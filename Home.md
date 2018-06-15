@@ -105,3 +105,8 @@ $|String
   * [Error Messages](https://msdn.microsoft.com/en-us/vba/language-reference-vba/articles/error-messages)
   * [Events](https://msdn.microsoft.com/en-us/vba/language-reference-vba/articles/events-object-vba-add-in-object-model)
   * [WithEvents](https://msdn.microsoft.com/en-us/vba/language-reference-vba/articles/withevents-keyword)
+
+## Connection string syntax
+* [Connection String Syntax](https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/connection-string-syntax)
+* [Microsoft OLE DB Provider for SQL Server Overview](https://docs.microsoft.com/en-us/sql/ado/guide/appendixes/microsoft-ole-db-provider-for-sql-server)
+* [Using ADO with SQL Server Native Client](https://docs.microsoft.com/en-us/sql/relational-databases/native-client/applications/using-ado-with-sql-server-native-client)
